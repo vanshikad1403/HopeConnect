@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Donations - HopeConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav class="container">
+        <a href="index.html" class="logo">HopeConnect</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listings.html" class="active">See Donations</a></li>
+            <li><a href="donate.html">Donate Items</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="page-main container">
+    <section class="listings-section">
+        <h2>Available Donations</h2>
+        <p>Browse the items below. Click "Request Item" to get in touch with the donor.</p>
+
+        <div class="filter-controls">
+            <input type="text" id="searchInput" placeholder="Search for items...">
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Food">Food</option>
+                <option value="Clothes">Clothes</option>
+                <option value="Books">Books</option>
+                <option value="Furniture">Furniture</option>
+            </select>
+        </div>
+
+        <div id="listings-grid" class="listings-grid">
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 HopeConnect. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
